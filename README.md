@@ -20,8 +20,11 @@ bottom of this file.
 
 | Endpoint | Price | Description |
 |---|---|---|
-| `POST /wc/v1/{country}/bot` | 1.0 XRP | Standard API — factual data from government sources |
-| `POST /wc/v1/{country}/bot/ai` | 5.0 XRP | AI Enhanced API — analyzed data, comparison, recommendations |
+| `POST /wc/v1/{country}/bot` | 1 XRP | Standard API — factual data from government sources |
+| `POST /wc/v1/{country}/bot/ai` | 7 XRP | AI Enhanced API — analyzed data, comparison, recommendations |
+| `POST /wc/v1/{country}/bot/custom` | 15 XRP | Custom tier |
+| `POST /wc/v1/{country}/bot-evm` | $1.00 USDC | Same tiers on Base (bot-evm/ai, /custom: $7, $15) |
+| `POST /wc/v1/{country}/bot-solana` | $1.00 USDC | Same tiers on Solana (bot-solana/ai, /custom: $7, $15) |
 | `POST /wc/v1/{country}/health` | FREE | Health check — returns 200 with service status |
 
 ### How x402 Payment Works
@@ -135,7 +138,8 @@ curl https://xrplme.online/wc/v1/thailand/health
 | Endpoint | Price | Use Case |
 |---|---|---|
 | `/bot` | 1.0 XRP | Factual data — scraped government sources, fast |
-| `/bot/ai` | 5.0 XRP | AI-enhanced — analysis, comparison, recommendations |
+| `/bot/ai` | 7 XRP | AI-enhanced — analysis, comparison, recommendations |
+| `/bot/custom` | 15 XRP | Custom tier |
 | `/health` | FREE | Service status check |
 
 ## Investigate — screening and company look-up
