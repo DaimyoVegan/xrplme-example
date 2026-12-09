@@ -159,8 +159,8 @@ One country per lookup; there is no global endpoint.
 
 | Endpoint | Price | Slugs |
 |---|---|---|
-| `/wc/v1/{country}/bot-evm-deep` | $2.00 Base USDC | thailand, usa, canada, vietnam, japan, germany, estonia, spain, portugal, mexico, colombia, brazil, argentina |
-| `/wc/v1/{country}/bot-solana-deep` | $2.00 Solana USDC | same |
+| `/wc/v1/{country}/bot-evm-deep` | $5.00 Base USDC | thailand, usa, canada, vietnam, japan |
+| `/wc/v1/{country}/bot-solana-deep` | $5.00 Solana USDC | same |
 | `/wc/deep/bot` | 2 XRP | body `{"slug":"thailand","question":"How do I hire foreign workers — visa requirements?"}` |
 
 ## Agent intent registry
