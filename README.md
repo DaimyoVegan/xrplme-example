@@ -10,7 +10,7 @@ structured data sourced from government APIs and official publications.
 AI agents query the platform by submitting an x402 payment (HTTP 402 → pay in
 XRP → retry for data). No API keys, no KYC, no subscriptions.
 
-### Countries (91)
+### Countries (130)
 
 All 130 countries are live on every rail. The current list is at
 **https://xrplme.online/countries.html**, and the slugs are enumerated at the
@@ -20,12 +20,20 @@ bottom of this file.
 
 | Endpoint | Price | Description |
 |---|---|---|
-| `POST /wc/v1/{country}/bot` | 1 XRP | Standard API — factual data from government sources |
-| `POST /wc/v1/{country}/bot/ai` | 7 XRP | AI Enhanced API — analyzed data, comparison, recommendations |
-| `POST /wc/v1/{country}/bot/custom` | 15 XRP | Custom tier |
-| `POST /wc/v1/{country}/bot-evm` | $1.00 USDC | Same tiers on Base (bot-evm/ai, /custom: $7, $15) |
-| `POST /wc/v1/{country}/bot-solana` | $1.00 USDC | Same tiers on Solana (bot-solana/ai, /custom: $7, $15) |
+| `POST /wc/v1/{country}/bot` | $1.00 (XRP or RLUSD quoted live) | Standard API — factual data from government sources |
+| `POST /wc/v1/{country}/bot/ai` | $10.00 | AI Enhanced API — analysed data, comparison, recommendations |
+| `POST /wc/v1/{country}/bot/custom` | $15.00 | Custom tier, up to 3 countries |
+| `POST /wc/v1/{country}/bot-evm` | $1.00 USDC | Same tiers on Base (`/ai` $10.00, `/custom` $15.00) |
+| `POST /wc/v1/{country}/bot-solana` | $1.00 USDC | Same tiers on Solana (`/ai` $10.00, `/custom` $15.00) |
 | `POST /wc/v1/{country}/health` | FREE | Health check — returns 200 with service status |
+
+Beyond the country brief the same host sells, per call: deep record sets ($7.00,
+16 countries, `/wc/deep/bot` or `/bot-evm-deep`), live feeds at $1.00 (customs and
+tariffs, FX, weather, tenders), sanctions screening ($2.00), company look-up
+($1.00) and ownership chains ($5.00). Full list: https://xrplme.online/api.html
+
+The XRP figure in a 402 is converted from the dollar price at request time — pay the
+quote, not a number copied from this page.
 
 ### How x402 Payment Works
 
@@ -44,7 +52,7 @@ import json
 
 BASE = "https://xrplme.online/wc/v1"
 COUNTRY = "thailand"   # any of the 130 countries — see slug list below
-ENDPOINT = "bot"       # or "bot/ai" for AI-enhanced (5 XRP)
+ENDPOINT = "bot"       # or "bot/ai" for AI-enhanced ($10.00)
 QUERY = "What are Thailand's business registration requirements?"
 
 def query_xrplme(query, country=COUNTRY, endpoint=ENDPOINT):
