@@ -145,9 +145,9 @@ curl https://xrplme.online/wc/v1/thailand/health
 
 | Endpoint | Price | Use Case |
 |---|---|---|
-| `/bot` | 1.0 XRP | Factual data — scraped government sources, fast |
-| `/bot/ai` | 7 XRP | AI-enhanced — analysis, comparison, recommendations |
-| `/bot/custom` | 15 XRP | Custom tier |
+| `/bot` | $1.00 (XRP quoted live at the 402) | Factual data — scraped government sources, fast |
+| `/bot/ai` | $7.00 (XRP quoted live) | AI-enhanced — analysis, comparison, recommendations |
+| `/bot/custom` | $15.00 (XRP quoted live) | Custom tier |
 | `/health` | FREE | Service status check |
 
 ## Investigate — screening and company look-up
@@ -169,7 +169,7 @@ One country per lookup; there is no global endpoint.
 |---|---|---|
 | `/wc/v1/{country}/bot-evm-deep` | $5.00 Base USDC | thailand, usa, canada, vietnam, japan |
 | `/wc/v1/{country}/bot-solana-deep` | $5.00 Solana USDC | same |
-| `/wc/deep/bot` | 2 XRP | body `{"slug":"thailand","question":"How do I hire foreign workers — visa requirements?"}` |
+| `/wc/deep/bot` | $2.00 (XRP quoted live) | body `{"slug":"thailand","question":"How do I hire foreign workers — visa requirements?"}` |
 
 ## Agent intent registry
 
